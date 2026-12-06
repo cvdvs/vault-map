@@ -1,0 +1,17 @@
+{
+  "root": "~/Documents/Obsidian",
+  "port": 4620,
+  "vaults": {
+    "My Work Vault": { "group": "Work", "roots": ["wiki"] },
+    "Reading Notes": { "group": "Research", "roots": ["."], "skip": ["Templates", "Attachments"] },
+    "Journal": { "group": "Personal", "roots": ["."] }
+  },
+  "ignoreVaults": [],
+  "skipFolders": ["raw", "node_modules"],
+  "skipFiles": ["index.md", "log.md", "readme.md", "agents.md", "claude.md", "_template.md"],
+  "smallTypes": ["claim", "recommendation"],
+  "smallFolders": ["claims", "recommendations"],
+  "tensionsFolder": "contradictions",
+  "ignoreTags": [],
+  "sectionNames": []
+}

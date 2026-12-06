@@ -1,0 +1,8 @@
+node_modules/
+vault-map.config.json
+demo/
+mac/Vault Map.app/
+mac/icon.icns
+.DS_Store
+CLAUDE.md
+memory.md

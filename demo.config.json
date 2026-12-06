@@ -1,0 +1,135 @@
+{
+  "root": "./demo",
+  "dataDir": "./demo/.vault-map-data",
+  "port": 4621,
+  "vaults": {
+    "Studio Notes": {
+      "group": "Work",
+      "roots": [
+        "wiki"
+      ]
+    },
+    "Reading Garden": {
+      "group": "Research",
+      "roots": [
+        "wiki"
+      ]
+    },
+    "Field Journal": {
+      "group": "Personal",
+      "roots": [
+        "wiki"
+      ]
+    }
+  },
+  "sectionNames": [
+    {
+      "name": "Branding",
+      "anchors": [
+        "Logo",
+        "Palette",
+        "Type scale",
+        "Brand voice"
+      ]
+    },
+    {
+      "name": "Pricing",
+      "anchors": [
+        "Retainer",
+        "Fixed fee",
+        "Discount",
+        "Anchor price"
+      ]
+    },
+    {
+      "name": "User research",
+      "anchors": [
+        "Interview",
+        "Survey",
+        "Persona",
+        "Heatmap"
+      ]
+    },
+    {
+      "name": "Growth",
+      "anchors": [
+        "Newsletter",
+        "Landing page",
+        "Referral",
+        "Lead magnet"
+      ]
+    },
+    {
+      "name": "Astronomy",
+      "anchors": [
+        "Comet",
+        "Nebula",
+        "Red giant",
+        "Eclipse"
+      ]
+    },
+    {
+      "name": "Ecology",
+      "anchors": [
+        "Mycelium",
+        "Wetland",
+        "Estuary",
+        "Soil carbon"
+      ]
+    },
+    {
+      "name": "Type history",
+      "anchors": [
+        "Gutenberg",
+        "Blackletter",
+        "Kerning",
+        "Ligature"
+      ]
+    },
+    {
+      "name": "Attention",
+      "anchors": [
+        "Working memory",
+        "Salience",
+        "Habit loop",
+        "Cognitive load"
+      ]
+    },
+    {
+      "name": "Client work",
+      "anchors": [
+        "Kickoff",
+        "Brief",
+        "Feedback round",
+        "Handover"
+      ]
+    },
+    {
+      "name": "Product design",
+      "anchors": [
+        "Roadmap",
+        "Onboarding",
+        "Empty state",
+        "Checkout"
+      ]
+    },
+    {
+      "name": "Music theory",
+      "anchors": [
+        "Counterpoint",
+        "Modal scale",
+        "Fugue",
+        "Cadence"
+      ]
+    },
+    {
+      "name": "Cities",
+      "anchors": [
+        "Street grid",
+        "Market square",
+        "Tram line",
+        "Courtyard"
+      ]
+    }
+  ]
+}
