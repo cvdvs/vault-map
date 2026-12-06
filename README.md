@@ -93,4 +93,6 @@ It needs Xcode's command line tools (`xcode-select --install`). The app includes
 
 MIT. See [LICENSE](LICENSE).
 
+This is shared as is. I built it for my own vaults and use it every day, but I can't promise fixes, new features or replies to issues. You're welcome to fork it and make it your own.
+
 Made by [GOODGLYPH](https://goodglyph.com).
